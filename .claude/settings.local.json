@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew assembleDebug --stacktrace)",
+      "Bash(./gradlew assembleDebug --no-daemon)",
+      "Bash(git -C \"C:\\\\Users\\\\ACER\\\\AndroidStudioProjects\\\\TrufiTrack\" diff --name-only)"
+    ]
+  }
+}
